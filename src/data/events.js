@@ -76,56 +76,8 @@ export const WEDDING_DAYS = [
     },
   },
   {
-    id: 'day-2',
-    dayLabel: 'Day 2',
-    shortDate: '15 Feb',
-    weekday: 'Monday',
-    fullDate: 'Monday, 15th February 2027',
-    title: 'Shubh Vivah',
-    subtitle: 'Jaan Prasthan, Hast Melap & Dinner',
-    vibe: 'Two hearts unite, two families come together, and a beautiful forever begins. Come bless the couple as the royal procession arrives, hands join under the mandap, and celebrations continue.',
-    venueName: 'Bhavans Party Plot',
-    venueAddress: "Near Vrajbhoomi, Bhavan's Crossing, Waghodia Rd, Shree Hari Twp, Madhavpura, Vadodara, Gujarat - 390019",
-    mapsUrl:
-      'https://www.google.com/maps/dir/?api=1&destination=Bhavans+Party+Plot+Waghodia+Rd+Vadodara+390019',
-    events: [
-      {
-        id: 'jaan-prasthan',
-        name: 'Jaan Prasthan',
-        time: '4:00 PM',
-        icon: 'jaan',
-        note: "Joyful departure of the groom's royal wedding procession",
-      },
-      {
-        id: 'hast-melap',
-        name: 'Hast Melap',
-        time: '6:30 PM',
-        icon: 'hastmelap',
-        note: 'Sacred joining of hands under the wedding mandap',
-      },
-      {
-        id: 'day2-dinner',
-        name: 'Swaruchi Bhojan (Dinner)',
-        time: '7:30 PM onwards',
-        icon: 'dinner',
-        note: 'Grand wedding banquet with family & friends',
-      },
-    ],
-    calendar: {
-      title: "Mayank & Pooja's Shubh Vivah — Jaan Prasthan, Hast Melap & Dinner",
-      startUtc: '20270215T103000Z', // 4:00 PM IST
-      endUtc: '20270215T173000Z', // 11:00 PM IST
-      timeSummary: '4:00 PM – 11:00 PM IST',
-      location:
-        "Bhavans Party Plot, Near Vrajbhoomi, Bhavan's Crossing, Waghodia Rd, Shree Hari Twp, Madhavpura, Vadodara, Gujarat 390019",
-      description:
-        "Day 2 — Shubh Vivah (Mayank & Pooja)\n\nSchedule:\n• Jaan Prasthan: 4:00 PM\n• Hast Melap: 6:30 PM\n• Swaruchi Bhojan (Dinner): 7:30 PM onwards\n\nVenue: Bhavans Party Plot, Waghodia Rd, Vadodara, Gujarat 390019",
-      icsFilename: 'Mayank-Pooja-Day2-Shubh-Vivah.ics',
-    },
-  },
-  {
     id: 'day-3',
-    dayLabel: 'Day 3',
+    dayLabel: 'Day 2',
     shortDate: '17 Feb',
     weekday: 'Wednesday',
     fullDate: 'Wednesday, 17th February 2027',
@@ -159,8 +111,8 @@ export const WEDDING_DAYS = [
       timeSummary: '7:00 PM – 11:00 PM IST',
       location: 'Aatithya Farm Party Plot, Pandit Dindayal Road, Raysan, Gandhinagar, Gujarat 382426',
       description:
-        "Day 3 — Wedding Reception (Mayank & Pooja)\n\nSchedule:\n• Reception: 7:00 PM\n• Dinner: 7:30 PM onwards\n\nVenue: Aatithya Farm Party Plot, Pandit Dindayal Road, Raysan, Gandhinagar, Gujarat 382426",
-      icsFilename: 'Mayank-Pooja-Day3-Wedding-Reception.ics',
+        "Day 2 — Wedding Reception (Mayank & Pooja)\n\nSchedule:\n• Reception: 7:00 PM\n• Dinner: 7:30 PM onwards\n\nVenue: Aatithya Farm Party Plot, Pandit Dindayal Road, Raysan, Gandhinagar, Gujarat 382426",
+      icsFilename: 'Mayank-Pooja-Day2-Wedding-Reception.ics',
     },
   },
 ];

@@ -15,7 +15,7 @@ const customCouplePhotos = import.meta.glob('../../assets/images/couple-photo.*'
 });
 const couplePhoto = Object.values(customCouplePhotos)[0] || couplePhotoDefault;
 
-const TARGET_DATE_MS = new Date('2027-02-15T18:30:00+05:30').getTime();
+const TARGET_DATE_MS = new Date('2027-02-14T14:30:00+05:30').getTime();
 
 function getTimeRemaining() {
   const diff = Math.max(0, TARGET_DATE_MS - Date.now());

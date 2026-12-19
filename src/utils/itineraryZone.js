@@ -1,6 +1,6 @@
 /**
  * Detects whether the viewport is currently within the Events Itinerary chapters
- * (Chapter I / day-1 through Chapter III / day-3, before Chapter IV / blessings).
+ * (Chapter I / day-1 through Chapter II / day-3, before Chapter III / blessings).
  */
 export function isViewportInItinerary() {
   if (typeof document === 'undefined' || typeof window === 'undefined') return false;

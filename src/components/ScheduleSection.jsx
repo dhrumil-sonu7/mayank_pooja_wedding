@@ -22,15 +22,17 @@ import { CornerOrnament, GoldDivider, MandalaSvg, ScrollJourneyConnector } from 
 import RitualIcon from './RitualIcon';
 
 // Auto-discover per-day celebration videos dropped into assets/videos/
-const uploadedVideos = import.meta.glob('../../assets/videos/*.{mp4,webm,mov}', {
-  eager: true,
-  import: 'default',
-});
+const uploadedVideos = import.meta.glob(
+  ['../../assets/videos/*haldi*.{mp4,webm,mov}', '../../assets/videos/*reception*.{mp4,webm,mov}'],
+  {
+    eager: true,
+    import: 'default',
+  },
+);
 
 function resolveDayVideo(dayId) {
   const matchMap = {
     'day-1': ['day1-haldi', 'day1_haldi', 'haldi'],
-    'day-2': ['day2-wedding', 'day2_wedding', 'wedding', 'shubh-vivah'],
     'day-3': ['day3-reception', 'day3_reception', 'reception'],
   };
   const keys = matchMap[dayId] || [];
@@ -57,18 +59,6 @@ const DAY_THEMES = {
     videoTitle: 'Haldi Carnival & Manglik Highlight Reel',
     videoBg: 'from-[#8C3906] via-[#B45309] to-[#6D2B04]',
   },
-  'day-2': {
-    headerBg: 'from-[#4A0D18] via-[#7A162A] to-[#3B0812]',
-    badgeClass: 'bg-[#7A162A]/10 text-[#7A162A] border-[#C89B3C]/50',
-    cardSurface: 'bg-[#FFFDF8] bg-card-silk',
-    accentIconBg: 'bg-[#7A162A]/10 text-[#7A162A] border-[#C89B3C]/60',
-    timePill: 'bg-[#5C1020] text-[#FAF4E8]',
-    primaryBtn: 'bg-[#5C1020] hover:bg-[#7A162A] border-[#5C1020]',
-    chapterLabel: 'Chapter II · Shubh Vivah',
-    videoFileHint: 'day2-wedding.mp4',
-    videoTitle: 'Shubh Vivah & Hast Melap Highlight Reel',
-    videoBg: 'from-[#3B0812] via-[#661224] to-[#26040B]',
-  },
   'day-3': {
     headerBg: 'from-[#164234] via-[#1E5643] to-[#13382C]',
     badgeClass: 'bg-[#164234]/10 text-[#164234] border-[#1E5643]/35',
@@ -76,7 +66,7 @@ const DAY_THEMES = {
     accentIconBg: 'bg-[#164234]/10 text-[#164234] border-[#1E5643]/40',
     timePill: 'bg-[#164234] text-[#FAF4E8]',
     primaryBtn: 'bg-[#164234] hover:bg-[#1E5643] border-[#164234]',
-    chapterLabel: 'Chapter III · Grand Finale · Wedding Reception',
+    chapterLabel: 'Chapter II · Grand Finale · Wedding Reception',
     videoFileHint: 'day3-reception.mp4',
     videoTitle: 'Wedding Reception Highlight Reel',
     videoBg: 'from-[#13382C] via-[#1E5643] to-[#0E2920]',
@@ -422,8 +412,7 @@ function ScrollDayCard({ day, index, openCalMenuId, setOpenCalMenuId, downloaded
 const JOURNEY_STEPS = [
   { id: 'hero', label: 'Invite' },
   { id: 'day-1', label: 'Day 1' },
-  { id: 'day-2', label: 'Day 2' },
-  { id: 'day-3', label: 'Day 3' },
+  { id: 'day-3', label: 'Day 2' },
   { id: 'blessings', label: 'Blessings' },
   { id: 'rsvp', label: 'RSVP' },
 ];
@@ -523,7 +512,7 @@ export default function ScheduleSection() {
           <GoldDivider className="mt-4" />
         </motion.div>
 
-        {/* Scroll Journey: Day 1 -> Connector -> Day 2 -> Connector -> Day 3 -> Connector (to Blessings) */}
+        {/* Scroll Journey: Day 1 -> Connector -> Day 2 (Reception) -> Connector (to Blessings) */}
         <div>
           {WEDDING_DAYS.map((day, idx) => (
             <React.Fragment key={day.id}>
@@ -538,8 +527,7 @@ export default function ScheduleSection() {
               />
 
               {idx === 0 && <ScrollJourneyConnector label={t.schedule.connectors.toDay2} />}
-              {idx === 1 && <ScrollJourneyConnector label={t.schedule.connectors.toDay3} />}
-              {idx === 2 && <ScrollJourneyConnector label={t.schedule.connectors.toBlessings} />}
+              {idx === 1 && <ScrollJourneyConnector label={t.schedule.connectors.toBlessings} />}
             </React.Fragment>
           ))}
         </div>

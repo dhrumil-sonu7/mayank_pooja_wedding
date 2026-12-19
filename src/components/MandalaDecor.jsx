@@ -121,7 +121,7 @@ export function FloralToran({ className = '' }) {
   );
 }
 
-/* Scroll-drawn golden vine connector between Day 1 -> Day 2 -> Day 3 -> RSVP */
+/* Scroll-drawn golden vine connector between Day 1 -> Day 2 -> Blessings -> RSVP */
 export function ScrollJourneyConnector({ label = 'Next Celebration' }) {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({
